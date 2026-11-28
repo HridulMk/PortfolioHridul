@@ -44,6 +44,7 @@ export const Route = createRootRoute({
   component: () => (
     <html lang="en" className="antialiased" suppressHydrationWarning>
       <head>
+      <meta name="google-site-verification" content="YK9raLj_eFlLoL2pHzhKcYYUH0Ac0EKUD-8INnj8l3k" />
         <HeadContent />
       </head>
       <body>
