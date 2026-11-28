@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Hridul M Anilkumar | Digital Marketer & Designer";
+const APP_NAME = "Hridul M Anilkumar | Software Engineer, Digital Marketer & Designer";
 const DESCRIPTION =
   "Portfolio of Hridul M Anilkumar, a digital marketer and designer blending thoughtful design, data-informed marketing, and a strong foundation in technology.";
 
