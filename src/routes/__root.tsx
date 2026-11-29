@@ -18,7 +18,7 @@ export const Route = createRootRoute({
       { name: "color-scheme", content: "dark" },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { name: "author", content: "Hridul M Anilkumar" },
-      { name: "keywords", content:  "Hridul M Anilkumar, Software Developer Kasaragod, Software Developer Kerala, Full Stack Developer Kasaragod, Full Stack Developer Kerala, Web Developer Kerala, Web Developer Kasaragod, Software Engineer Kerala, AI Developer Kerala, Next.js Developer Kerala, React Developer Kerala, Python Developer Kerala, Django Developer Kerala, FastAPI Developer Kerala, Frontend Developer Kerala, Backend Developer Kerala, AI Engineer Kasaragod, UI/UX portfolio" },
+      { name: "keywords", content:  "Hridul M Anilkumar, Software Developer Kasaragod, Hridul, Hridul Kanhangad, Software Kanhangad, Software Developer Kerala, Full Stack Developer Kasaragod, Full Stack Developer Kerala, Web Developer Kerala, Web Developer Kasaragod, Software Engineer Kerala, AI Developer Kerala, Next.js Developer Kerala, React Developer Kerala, Python Developer Kerala, Django Developer Kerala, FastAPI Developer Kerala, Frontend Developer Kerala, Backend Developer Kerala, AI Engineer Kasaragod, UI/UX portfolio" },
       { property: "og:type", content: "website" },
       { property: "og:title", content: APP_NAME },
       { property: "og:description", content: DESCRIPTION },
@@ -62,7 +62,7 @@ export const Route = createRootRoute({
         }),
       },
     ],
-    
+
   }),
   component: () => (
     <html lang="en" className="antialiased" suppressHydrationWarning>
