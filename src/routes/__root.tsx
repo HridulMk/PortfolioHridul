@@ -3,9 +3,9 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Hridul M Anilkumar | Software Engineer, Digital Marketer & Designer";
+const APP_NAME =  "Hridul M Anilkumar | Software Developer in Kasaragod, Kerala";
 const DESCRIPTION =
-  "Portfolio of Hridul M Anilkumar, a digital marketer and designer blending thoughtful design, data-informed marketing, and a strong foundation in technology.";
+  "Hridul M Anilkumar is a Software Developer from Kasaragod, Kerala, specializing in Full Stack Development, Next.js, React, Python, Django, FastAPI, and AI-powered applications. Explore software projects, web applications, and technical expertise.";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -18,12 +18,17 @@ export const Route = createRootRoute({
       { name: "color-scheme", content: "dark" },
       { name: "robots", content: "index, follow, max-image-preview:large" },
       { name: "author", content: "Hridul M Anilkumar" },
-      { name: "keywords", content: "Hridul M Anilkumar, digital marketer, designer, digital marketing, UI/UX design, portfolio" },
+      { name: "keywords", content:  "Hridul M Anilkumar, Software Developer Kasaragod, Software Developer Kerala, Full Stack Developer Kasaragod, Full Stack Developer Kerala, Web Developer Kerala, Web Developer Kasaragod, Software Engineer Kerala, AI Developer Kerala, Next.js Developer Kerala, React Developer Kerala, Python Developer Kerala, Django Developer Kerala, FastAPI Developer Kerala, Frontend Developer Kerala, Backend Developer Kerala, AI Engineer Kasaragod, UI/UX portfolio" },
       { property: "og:type", content: "website" },
       { property: "og:title", content: APP_NAME },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:site_name", content: "Hridul M Anilkumar Portfolio" },
       { property: "og:locale", content: "en_IN" },
+      { property: "og:url", content: "https://hridul-m-anilkumar.vercel.app/" },
+      { property: "og:image", content: "https://hridul-m-anilkumar.vercel.app/Hridul.jpeg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Hridul M Anilkumar" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:title", content: APP_NAME },
       { name: "twitter:description", content: DESCRIPTION },
