@@ -49,6 +49,20 @@ export const Route = createRootRoute({
       // { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
       { rel: "apple-touch-icon", href: "/Hridul.jpeg" },
     ],
+
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "Hridul M Anilkumar",
+          alternateName: "Hridul Portfolio",
+          url: "https://hridul-m-anilkumar.vercel.app/",
+        }),
+      },
+    ],
+    
   }),
   component: () => (
     <html lang="en" className="antialiased" suppressHydrationWarning>
